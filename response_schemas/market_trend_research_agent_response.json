@@ -1,0 +1,50 @@
+{
+  "agent_name": "Market & Trend Research Agent",
+  "agent_id": "69a2cab98dd7affd17fe91c2",
+  "description": "Scans Reddit, Twitter/X, Hacker News, Product Hunt, Google Trends, G2, Capterra for SaaS demand signals, trending categories, user pain points, and willingness-to-pay indicators. Cross-validates signals across multiple sources.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_trends": [
+      {
+        "opportunity_name": "string",
+        "category": "string",
+        "demand_signals": [
+          {
+            "source": "string",
+            "signal_description": "string",
+            "engagement_level": "string"
+          }
+        ],
+        "search_volume_trend": "string",
+        "pain_points": ["string"],
+        "willingness_to_pay": "string",
+        "overall_demand_score": "number"
+      }
+    ],
+    "emerging_categories": ["string"],
+    "summary": "string"
+  },
+  "example_response": {
+    "market_trends": [
+      {
+        "opportunity_name": "AI-Powered Customer Support SaaS",
+        "category": "AI/Customer Support",
+        "demand_signals": [
+          {
+            "source": "Reddit r/SaaS",
+            "signal_description": "Multiple threads asking for affordable AI chatbot solutions for SMBs",
+            "engagement_level": "high"
+          }
+        ],
+        "search_volume_trend": "rising",
+        "pain_points": ["High cost of existing solutions", "Difficulty in customization"],
+        "willingness_to_pay": "$50-200/month",
+        "overall_demand_score": 8.5
+      }
+    ],
+    "emerging_categories": ["AI-native vertical SaaS", "Developer productivity tools"],
+    "summary": "Strong demand signals detected across AI customer support and developer tools verticals."
+  }
+}

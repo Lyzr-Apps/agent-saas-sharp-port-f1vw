@@ -1,0 +1,52 @@
+{
+  "agent_name": "Competitor & Revenue Analysis Agent",
+  "agent_id": "69a2cab98dd7affd17fe91c6",
+  "description": "Investigates existing SaaS players for each identified opportunity. Researches pricing tiers, estimated revenue, traffic, funding rounds, customer sentiment from G2/Capterra, user complaints, feature gaps, and competitive weaknesses.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "competitors": [
+      {
+        "company_name": "string",
+        "website": "string",
+        "pricing_model": "string",
+        "pricing_tiers": "string",
+        "estimated_revenue": "string",
+        "estimated_traffic": "string",
+        "funding_total": "string",
+        "funding_rounds": "string",
+        "review_sentiment": "string",
+        "g2_rating": "string",
+        "key_complaints": ["string"],
+        "feature_gaps": ["string"],
+        "weaknesses": ["string"]
+      }
+    ],
+    "competitive_intensity": "string",
+    "biggest_gaps": ["string"],
+    "summary": "string"
+  },
+  "example_response": {
+    "competitors": [
+      {
+        "company_name": "Intercom",
+        "website": "https://intercom.com",
+        "pricing_model": "Per seat + usage-based",
+        "pricing_tiers": "Starter ($74/mo), Pro ($395/mo), Enterprise (custom)",
+        "estimated_revenue": "$250M+ ARR",
+        "estimated_traffic": "5M monthly visits",
+        "funding_total": "$241M",
+        "funding_rounds": "Series D",
+        "review_sentiment": "mixed",
+        "g2_rating": "4.5/5",
+        "key_complaints": ["Expensive for small teams", "Complex pricing"],
+        "feature_gaps": ["No native AI agent builder", "Limited multilingual support"],
+        "weaknesses": ["Price barrier for SMBs", "Feature bloat"]
+      }
+    ],
+    "competitive_intensity": "high",
+    "biggest_gaps": ["Affordable AI-first customer support for SMBs"],
+    "summary": "High competitive intensity but significant pricing and AI capability gaps."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "agent_name": "SaaS Intelligence Coordinator",
+  "agent_id": "69a2cad8f4fdb137b54567fa",
+  "description": "Master coordinator that parses user queries, determines research scope (vertical, geography, depth level), delegates to Market Research, Competitor Analysis, and Opportunity Scoring sub-agents, then aggregates all findings into unified executive summaries and detailed structured reports.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "opportunities": [
+      {
+        "opportunity_name": "string",
+        "problem_statement": "string",
+        "target_persona": "string",
+        "category": "string",
+        "scores": {
+          "market_demand": "number",
+          "demand_validation": "number",
+          "revenue_potential": "number",
+          "competitive_gap": "number",
+          "ease_of_entry": "number",
+          "composite_score": "number"
+        },
+        "tam_estimate": "string",
+        "sam_estimate": "string",
+        "revenue_model": "string",
+        "pricing_strategy": "string",
+        "gtm_strategy": "string",
+        "mvp_features": [
+          "string"
+        ],
+        "revenue_projections": {
+          "year1_best": "string",
+          "year1_realistic": "string",
+          "year1_conservative": "string",
+          "year3_best": "string",
+          "year3_realistic": "string",
+          "year3_conservative": "string"
+        },
+        "demand_evidence": [
+          "string"
+        ],
+        "competitors": [
+          {
+            "company_name": "string",
+            "pricing_model": "string",
+            "estimated_revenue": "string",
+            "review_sentiment": "string",
+            "key_gaps": [
+              "string"
+            ]
+          }
+        ],
+        "competitive_intensity": "string",
+        "dev_blueprint": "string"
+      }
+    ],
+    "emerging_trends": [
+      "string"
+    ],
+    "scan_metadata": {
+      "query": "string",
+      "sources_scanned": [
+        "string"
+      ],
+      "total_opportunities_found": "number",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "opportunities": [
+      {
+        "opportunity_name": "sample string",
+        "problem_statement": "sample string",
+        "target_persona": "sample string",
+        "category": "sample string",
+        "scores": {
+          "market_demand": 0,
+          "demand_validation": 0,
+          "revenue_potential": 0,
+          "competitive_gap": 0,
+          "ease_of_entry": 0,
+          "composite_score": 0
+        },
+        "tam_estimate": "sample string",
+        "sam_estimate": "sample string",
+        "revenue_model": "sample string",
+        "pricing_strategy": "sample string",
+        "gtm_strategy": "sample string",
+        "mvp_features": [
+          "sample string"
+        ],
+        "revenue_projections": {
+          "year1_best": "sample string",
+          "year1_realistic": "sample string",
+          "year1_conservative": "sample string",
+          "year3_best": "sample string",
+          "year3_realistic": "sample string",
+          "year3_conservative": "sample string"
+        },
+        "demand_evidence": [
+          "sample string"
+        ],
+        "competitors": [
+          {
+            "company_name": "sample string",
+            "pricing_model": "sample string",
+            "estimated_revenue": "sample string",
+            "review_sentiment": "sample string",
+            "key_gaps": [
+              "sample string"
+            ]
+          }
+        ],
+        "competitive_intensity": "sample string",
+        "dev_blueprint": "sample string"
+      }
+    ],
+    "emerging_trends": [
+      "sample string"
+    ],
+    "scan_metadata": {
+      "query": "sample string",
+      "sources_scanned": [
+        "sample string"
+      ],
+      "total_opportunities_found": 0,
+      "timestamp": "sample string"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "agent_name": "Opportunity Scoring & Strategy Agent",
+  "agent_id": "69a2cab9f4fdb137b54567f4",
+  "description": "Synthesizes research and competitor data into structured opportunity profiles with numeric scores (1-10), TAM/SAM estimates, revenue models, pricing strategies, go-to-market plans, MVP blueprints, and revenue projection scenarios.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "opportunities": [
+      {
+        "opportunity_name": "string",
+        "problem_statement": "string",
+        "target_persona": "string",
+        "scores": {
+          "market_demand": "number",
+          "demand_validation": "number",
+          "revenue_potential": "number",
+          "competitive_gap": "number",
+          "ease_of_entry": "number",
+          "composite_score": "number"
+        },
+        "tam_estimate": "string",
+        "sam_estimate": "string",
+        "revenue_model": "string",
+        "pricing_strategy": "string",
+        "gtm_strategy": "string",
+        "mvp_features": ["string"],
+        "revenue_projections": {
+          "year1_best": "string",
+          "year1_realistic": "string",
+          "year1_conservative": "string",
+          "year3_best": "string",
+          "year3_realistic": "string",
+          "year3_conservative": "string"
+        },
+        "dev_blueprint": "string",
+        "demand_evidence": ["string"]
+      }
+    ],
+    "top_recommendation": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "opportunities": [
+      {
+        "opportunity_name": "AI-Native SMB Support Platform",
+        "problem_statement": "SMBs lack affordable, intelligent customer support automation",
+        "target_persona": "SMB founders and ops managers (10-200 employees)",
+        "scores": {
+          "market_demand": 8,
+          "demand_validation": 7,
+          "revenue_potential": 8,
+          "competitive_gap": 7,
+          "ease_of_entry": 6,
+          "composite_score": 7.2
+        },
+        "tam_estimate": "$15B global customer support software market",
+        "sam_estimate": "$2.5B SMB segment",
+        "revenue_model": "Usage-based SaaS with tiered plans",
+        "pricing_strategy": "Free tier (100 conversations/mo), Growth ($49/mo), Pro ($149/mo)",
+        "gtm_strategy": "Product-led growth via free tier, content marketing targeting SMB pain points",
+        "mvp_features": ["AI chatbot builder", "Knowledge base", "Ticket management", "Analytics dashboard", "Multi-channel inbox"],
+        "revenue_projections": {
+          "year1_best": "$1.2M ARR",
+          "year1_realistic": "$500K ARR",
+          "year1_conservative": "$200K ARR",
+          "year3_best": "$12M ARR",
+          "year3_realistic": "$5M ARR",
+          "year3_conservative": "$2M ARR"
+        },
+        "dev_blueprint": "Next.js + Python backend, 3-month MVP timeline, 2-person engineering team",
+        "demand_evidence": ["500+ Reddit threads on affordable support tools", "Rising Google Trends for 'AI customer support'"]
+      }
+    ],
+    "top_recommendation": "AI-Native SMB Support Platform",
+    "summary": "Top opportunity scores 7.2 composite with strong demand validation."
+  }
+}

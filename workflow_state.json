@@ -1,0 +1,61 @@
+{
+  "workflow": "SaaS Intelligence Engine",
+  "agents": {
+    "manager": {
+      "agent_id": "69a2cad8f4fdb137b54567fa",
+      "name": "SaaS Intelligence Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "managed_agents": [
+        "69a2cab98dd7affd17fe91c2",
+        "69a2cab98dd7affd17fe91c6",
+        "69a2cab9f4fdb137b54567f4"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "69a2cab98dd7affd17fe91c2",
+        "name": "Market & Trend Research Agent",
+        "type": "sub_agent",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2
+      },
+      {
+        "agent_id": "69a2cab98dd7affd17fe91c6",
+        "name": "Competitor & Revenue Analysis Agent",
+        "type": "sub_agent",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2
+      },
+      {
+        "agent_id": "69a2cab9f4fdb137b54567f4",
+        "name": "Opportunity Scoring & Strategy Agent",
+        "type": "sub_agent",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.4
+      }
+    ]
+  },
+  "schedules": {
+    "daily_scan": {
+      "schedule_id": "69a2cadf25d4d77f732f2ca8",
+      "agent_id": "69a2cad8f4fdb137b54567fa",
+      "cron_expression": "0 8 * * *",
+      "timezone": "America/New_York",
+      "is_active": false,
+      "message": "Run daily automated scan: Identify and rank the top emerging B2B and AI-native SaaS opportunities across all verticals. Scan Reddit, Twitter/X, Hacker News, Product Hunt, Google Trends, G2, and Capterra for demand signals. Only surface opportunities scoring 7+ composite. Provide executive summary and detailed opportunity profiles."
+    }
+  },
+  "primary_agent_id": "69a2cad8f4fdb137b54567fa",
+  "all_agent_ids": [
+    "69a2cab98dd7affd17fe91c2",
+    "69a2cab98dd7affd17fe91c6",
+    "69a2cab9f4fdb137b54567f4",
+    "69a2cad8f4fdb137b54567fa"
+  ]
+}
